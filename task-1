@@ -1,0 +1,21 @@
+#include <iostream>
+using namespace std;
+
+void hesablama(int a) {
+    int kvadrat = a * a;  
+    int kub = a * a * a;  
+    
+    cout << "Eded: " << a << endl;
+    cout << "Kvadrati: " << kvadrat << endl;
+    cout << "Kubu: " << kub << endl;
+}
+
+int main() {
+    int a;
+    cout << "Bir eded daxil edin: ";
+    cin >> a;
+
+    hesablama(a);
+    
+    return 0;
+}
